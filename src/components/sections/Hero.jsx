@@ -2,6 +2,6 @@ import React from 'react'
 
 export default function Hero() {
   return (
-    <div>Hero</div>
+    <div>i created my own branch</div>
   )
 }
